@@ -2,6 +2,14 @@
 
 Exploratory notebooks and reports for validating black carbon measurements and examining hourly I-80 traffic near the known BC sensor locations. The first May hourly comparison is available in [may26/comparison](may26/comparison/README.md).
 
+## Analysis at a glance
+
+![A single inverted pyramid showing source data, May preparation, hourly matching, and three nearby pairs](may26/selected_pairs/filtering_pyramid.svg)
+
+The pyramid distinguishes preparation and matching from the new proximity-and-coverage selection. Original BC negatives and duplicates remain preserved. The selected cases are exploratory; distance to a detector does not establish highway exposure.
+
+**Open the [May selected-pair dashboard](may26/selected_pairs/dashboard.html)** for a linked map and graphs: toggle pairs, switch between full-month, hour-of-day, and particular-day views, and compare all hours with the ≥80% traffic-observation sensitivity view. See the [selection and methods](may26/selected_pairs/README.md). Download/open the HTML in a browser; GitHub shows HTML source. These new May artifacts currently follow the existing local-only ignore rules.
+
 ## Start here
 
 - [Next steps and meeting update](NEXT_STEPS.md): progress, priorities, and the planned selected-pair case study.
